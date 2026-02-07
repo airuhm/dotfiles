@@ -1,0 +1,23 @@
+set nocompatible
+syntax on
+set number
+set termguicolors
+colorscheme retrobox
+filetype plugin indent on
+set ruler
+set showmatch
+set mouse=a
+set backspace=indent,eol,start
+set expandtab
+set smartcase
+set incsearch
+set hlsearch
+set cursorline
+set nowrap
+set splitright
+set splitbelow
+set wildmenu
+set wildmode=longest:full,full
+set expandtab
+set tabstop=4
+set scrolloff=5
